@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_votemeshdemo._tcp</string>
+	</array>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Нужно для общения устройств в локальной сети</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Нужно для подсчёта поднятых рук в голосовании.</string>
+</dict>
+</plist>
